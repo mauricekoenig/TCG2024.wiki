@@ -1,1 +1,1 @@
-This class is responsible for handling all of the input events. It doesn't implement any concrete instructions. Instead, it relies on abstractions - in this case the InputController 
+This class is responsible for handling input events. It manages the state of the current input action, as there can only be one input action at any given time in this game. 
