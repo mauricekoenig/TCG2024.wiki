@@ -1,1 +1,1 @@
-This class is responsible for handling all of the Unity Events, such as Input.GetMouseButton(x) and so on. 
+This class is responsible for handling all of the input events. It doesn't implement any concrete instructions. Instead, it relies on abstractions - in this case the InputController 
