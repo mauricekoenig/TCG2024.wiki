@@ -1,1 +1,1 @@
-This class is responsible for handling input events. It manages the state of the current input action, as there can only be one input action at any given time in this game. 
+Diese Klasse kümmert sich um das Management von InputEvents. Es wird registriert, zu welchem Zeitpunkt welche Maustaste geklickt wird und ob die Aktion im Kontext des Spiels zulässig ist.
