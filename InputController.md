@@ -1,0 +1,1 @@
+This class is responsible for handling all of the Unity Events, such as Input.GetMouseButton(x) and so on. 
